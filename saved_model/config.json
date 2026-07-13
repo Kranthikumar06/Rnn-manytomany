@@ -1,0 +1,1 @@
+{"vocab_size": 28996, "embedding_dim": 128, "hidden_size": 256, "num_labels": 9, "max_length": 128}
